@@ -1,12 +1,19 @@
-const api = async (method, period) =>
-  await fetch(
-    `https://ws.audioscrobbler.com/2.0/?method=${method}&user=${process.env.LASTFM_USER}&api_key=${process.env.API_KEY}&format=json&limit=10&period=${period}`
-  ).then((res) => res.json());
+const api = async (method, period) => {
+  const response = await fetch(
+    `https://ws.audioscrobbler.com/2.0/?method=${method}&user=${process.env.LASTFM_USER}&api_key=${process.env.API_KEY}&format=json&limit=10&period=${period}`,
+    { signal: AbortSignal.timeout(30000) }
+  );
+  if (!response.ok) throw new Error(`Last.fm request failed: ${response.status}`);
+  const data = await response.json();
+  if (data.error) throw new Error(`Last.fm error: ${data.message}`);
+  return data;
+};
 
 const tracks = async () => {
   const {
     toptracks: { track },
   } = await api("user.gettoptracks", "1month");
+  if (!Array.isArray(track) || !track.length) throw new Error("No tracks returned");
 
   const topTracks = track
     .map((item, idx) => {
@@ -33,6 +40,7 @@ const artists = async () => {
   const {
     topartists: { artist },
   } = await api("user.gettopartists", "3month");
+  if (!Array.isArray(artist) || !artist.length) throw new Error("No artists returned");
 
   const topArtists = artist
     .map((item, idx) => {
