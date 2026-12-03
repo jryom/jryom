@@ -1,4 +1,4 @@
-<h1>Hi there! <img src="assets/hand-wave.svg" width="35" height="35"></h1>
+<h1>Hi there! <img src="assets/hand-wave-apple.svg" width="42" height="42" align="top" alt="Waving hand"></h1>
 
 <p>I'm Jesper and I work as a developer in Copenhagen.</p>
 
@@ -7,21 +7,21 @@
 <h2>Recently starred repos</h2>
 
 <!-- stars_begin -->
-- [bookorbit/bookorbit](https://github.com/bookorbit/bookorbit): <em>BookOrbit: Your Reading Space</em>
-- [acsandmann/rift](https://github.com/acsandmann/rift): <em>a tiling and scrolling window manager for macos</em>
-- [alizahid/acorn](https://github.com/alizahid/acorn): <em>Reddit for mobile</em>
-- [terralist/terralist](https://github.com/terralist/terralist): <em>Terraform Private Registry for modules and providers manageable from a REST API</em>
-- [iluebbe/maintenance_supporter](https://github.com/iluebbe/maintenance_supporter): <em>Home Assistant custom integration for tracking and managing maintenance tasks with adaptive scheduling, sensor-based triggers, and notifications</em>
-- [bendews/apw](https://github.com/bendews/apw): <em>A CLI for Apple Passwords (also known as iCloud Keychain)</em>
-- [Versent/saml2aws](https://github.com/Versent/saml2aws): <em>CLI tool which enables you to login and retrieve AWS temporary credentials using a SAML IDP</em>
-- [readest/readest](https://github.com/readest/readest): <em>Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience.</em>
-- [Moonfin-Client/Moonfin-Core](https://github.com/Moonfin-Client/Moonfin-Core): <em>A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows</em>
-- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman): <em>🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.</em>
-- [cocoindex-io/cocoindex-code](https://github.com/cocoindex-io/cocoindex-code): <em>A super light-weight embedded code search engine CLI (AST based) that just works -  improves speed and efficiency for coding agent  🌟 Star if you like it!</em>
-- [vincentjanv/anthbot_genie_ha](https://github.com/vincentjanv/anthbot_genie_ha): <em>HomeAssistant integration for Anthbot Genie series</em>
-- [openchamber/openchamber](https://github.com/openchamber/openchamber): <em>Agentic Development Environment based on OpenCode AI agent</em>
-- [dirac-run/dirac](https://github.com/dirac-run/dirac): <em>Coding Agent singularly focused efficiency and context curation. Reduces API costs by 50-80% vs other agent AND improves the code quality at the same time. Uses Hash Anchored edits, massively parallel operations, AST manipulation and many many other optimizations.  https://dirac.run/</em>
-- [mrshu/github-statuses](https://github.com/mrshu/github-statuses): <em>The "Missing GitHub Status Page" -- a Flat Data attempt at historically documenting GitHub statuses</em>
+- [tsrs](https://github.com/oxc-project/tsrs): <em>Rust port of the TypeScript 7 type checker</em>
+- [ableton-mcp](https://github.com/ahujasid/ableton-mcp): <em>Control Ableton Live with any LLM: create tracks, arrange clips &amp; compose music via MCP</em>
+- [reddit-mcp-server](https://github.com/ismailsaoulaj/reddit-mcp-server): <em>A production-grade Model Context Protocol (MCP) server. Empowers AI assistants (…</em>
+- [LibreChat](https://github.com/LibreChat-AI/LibreChat): <em>The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, Deep…</em>
+- [bookorbit](https://github.com/bookorbit/bookorbit): <em>BookOrbit: Your Reading Space</em>
+- [rift](https://github.com/acsandmann/rift): <em>a tiling window manager for macos</em>
+- [acorn](https://github.com/alizahid/acorn): <em>Reddit for mobile</em>
+- [terralist](https://github.com/terralist/terralist): <em>Terraform Private Registry for modules and providers manageable from a REST API</em>
+- [maintenance_supporter](https://github.com/iluebbe/maintenance_supporter): <em>Home Assistant custom integration for tracking and managing maintenance task…</em>
+- [apw](https://github.com/bendews/apw): <em>A CLI for Apple Passwords (also known as iCloud Keychain)</em>
+- [saml2aws](https://github.com/Versent/saml2aws): <em>CLI tool which enables you to login and retrieve AWS temporary credentials using a SAML I…</em>
+- [readest](https://github.com/readest/readest): <em>Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless…</em>
+- [Moonfin-Core](https://github.com/Moonfin-Client/Moonfin-Core): <em>A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, We…</em>
+- [cocoindex-code](https://github.com/cocoindex-io/cocoindex-code): <em>A super light-weight embedded code search engine CLI (AST based) that just works -…</em>
+- [openchamber](https://github.com/openchamber/openchamber): <em>Agentic Development Environment based on OpenCode AI agent</em>
 <!-- stars_end -->
 
 <hr>
@@ -30,44 +30,68 @@
 
 <tr>
 
-<th align="center">
+<th align="left">
 <img width="415" height="1">
-<p>Top tracks (1 month)</p>
+<p>&nbsp;&nbsp;Current favorite tracks</p>
 </th>
 
-<th>
+<th align="left">
 <img width="415" height="1">
-<p>Top artists (3 months)</p>
+<p>&nbsp;&nbsp;Current favorite artists</p>
 </th>
 
 </tr>
 
 <tr>
 
-<td>
-
-<br>
+<td valign="top">
 
 <!-- tracks_begin -->
-1. [<img alt="spotify" width="18px" src="assets/spotify.png" />](https://open.spotify.com/search/froman%20If%20You%20Were) [<img alt="youtube" width="18px" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=froman%20If%20You%20Were) [froman - If You Were](https://www.last.fm/music/froman/_/If+You+Were)
-2. [<img alt="spotify" width="18px" src="assets/spotify.png" />](https://open.spotify.com/search/The%20Pogues%20Dirty%20Old%20Town) [<img alt="youtube" width="18px" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=The%20Pogues%20Dirty%20Old%20Town) [The Pogues - Dirty Old Town](https://www.last.fm/music/The+Pogues/_/Dirty+Old+Town)
-3. [<img alt="spotify" width="18px" src="assets/spotify.png" />](https://open.spotify.com/search/Tom%20Jarmey%20glass%20like%20water) [<img alt="youtube" width="18px" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Tom%20Jarmey%20glass%20like%20water) [Tom Jarmey - glass like water](https://www.last.fm/music/Tom+Jarmey/_/glass+like+water)
-4. [<img alt="spotify" width="18px" src="assets/spotify.png" />](https://open.spotify.com/search/Overmono%20Knight%20in%20Shining%20Prada) [<img alt="youtube" width="18px" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Overmono%20Knight%20in%20Shining%20Prada) [Overmono - Knight in Shining Prada](https://www.last.fm/music/Overmono/_/Knight+in+Shining+Prada)
-5. [<img alt="spotify" width="18px" src="assets/spotify.png" />](https://open.spotify.com/search/Sam%20Binga%20Niche%20Flex) [<img alt="youtube" width="18px" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Sam%20Binga%20Niche%20Flex) [Sam Binga - Niche Flex](https://www.last.fm/music/Sam+Binga/_/Niche+Flex)
-6. [<img alt="spotify" width="18px" src="assets/spotify.png" />](https://open.spotify.com/search/Seb%20Wildblood%204LUV) [<img alt="youtube" width="18px" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Seb%20Wildblood%204LUV) [Seb Wildblood - 4LUV](https://www.last.fm/music/Seb+Wildblood/_/4LUV)
-7. [<img alt="spotify" width="18px" src="assets/spotify.png" />](https://open.spotify.com/search/Overmono%20After%20the%20Rain) [<img alt="youtube" width="18px" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Overmono%20After%20the%20Rain) [Overmono - After the Rain](https://www.last.fm/music/Overmono/_/After+the+Rain)
-8. [<img alt="spotify" width="18px" src="assets/spotify.png" />](https://open.spotify.com/search/The%20Pogues%20Fairytale%20of%20New%20York%20(feat.%20Kirsty%20MacColl)) [<img alt="youtube" width="18px" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=The%20Pogues%20Fairytale%20of%20New%20York%20(feat.%20Kirsty%20MacColl)) [The Pogues - Fairytale of New York (feat…](https://www.last.fm/music/The+Pogues/_/Fairytale+of+New+York+(feat.+Kirsty+MacColl))
-9. [<img alt="spotify" width="18px" src="assets/spotify.png" />](https://open.spotify.com/search/Overmono%20Slowmotion) [<img alt="youtube" width="18px" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Overmono%20Slowmotion) [Overmono - Slowmotion](https://www.last.fm/music/Overmono/_/Slowmotion)
-10. [<img alt="spotify" width="18px" src="assets/spotify.png" />](https://open.spotify.com/search/Lali%20Puna%20Faking%20The%20Books) [<img alt="youtube" width="18px" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Lali%20Puna%20Faking%20The%20Books) [Lali Puna - Faking The Books](https://www.last.fm/music/Lali+Puna/_/Faking+The+Books)
+[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/froman%20If%20You%20Were) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=froman%20If%20You%20Were) &nbsp; froman - If You Were
+
+[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Overmono%20Knight%20in%20Shining%20Prada) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Overmono%20Knight%20in%20Shining%20Prada) &nbsp; Overmono - Knight in Shining Prada
+
+[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Overmono%20After%20the%20Rain) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Overmono%20After%20the%20Rain) &nbsp; Overmono - After the Rain
+
+[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Cunning%20MC%20Slazenger) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Cunning%20MC%20Slazenger) &nbsp; Cunning MC - Slazenger
+
+[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Overmono%20Slowmotion) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Overmono%20Slowmotion) &nbsp; Overmono - Slowmotion
+
+[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/The%20Pogues%20Dirty%20Old%20Town) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=The%20Pogues%20Dirty%20Old%20Town) &nbsp; The Pogues - Dirty Old Town
+
+[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Seb%20Wildblood%204LUV) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Seb%20Wildblood%204LUV) &nbsp; Seb Wildblood - 4LUV
+
+[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Overmono%20Even%20Angels%20Ghost) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Overmono%20Even%20Angels%20Ghost) &nbsp; Overmono - Even Angels Ghost
+
+[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Tom%20Jarmey%20glass%20like%20water) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Tom%20Jarmey%20glass%20like%20water) &nbsp; Tom Jarmey - glass like water
+
+[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Sam%20Binga%20Niche%20Flex) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Sam%20Binga%20Niche%20Flex) &nbsp; Sam Binga - Niche Flex
 <!-- tracks_end -->
 
 </td>
 
-<td>
-
-<br>
+<td valign="top">
 
 <!-- artists_begin -->
+[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Overmono) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Overmono) &nbsp; Overmono
+
+[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/The%20Pogues) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=The%20Pogues) &nbsp; The Pogues
+
+[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Sven%20Wunder) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Sven%20Wunder) &nbsp; Sven Wunder
+
+[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/froman) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=froman) &nbsp; froman
+
+[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Cunning%20MC) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Cunning%20MC) &nbsp; Cunning MC
+
+[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Ora%20Cogan) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Ora%20Cogan) &nbsp; Ora Cogan
+
+[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Nu%20Genea) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Nu%20Genea) &nbsp; Nu Genea
+
+[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Jogging%20House) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Jogging%20House) &nbsp; Jogging House
+
+[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Steve%20Reich) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Steve%20Reich) &nbsp; Steve Reich
+
+[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Blawan) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Blawan) &nbsp; Blawan
 <!-- artists_end -->
 
 </td>
