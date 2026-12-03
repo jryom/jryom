@@ -47,25 +47,25 @@
 <td valign="top">
 
 <!-- tracks_begin -->
-[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/froman%20If%20You%20Were) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=froman%20If%20You%20Were) &nbsp; froman - If You Were
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/froman%20If%20You%20Were) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=froman%20If%20You%20Were) &nbsp; froman - If You Were
 
-[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Overmono%20Knight%20in%20Shining%20Prada) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Overmono%20Knight%20in%20Shining%20Prada) &nbsp; Overmono - Knight in Shining Prada
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Overmono%20Knight%20in%20Shining%20Prada) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Overmono%20Knight%20in%20Shining%20Prada) &nbsp; Overmono - Knight in Shining Prada
 
-[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Overmono%20After%20the%20Rain) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Overmono%20After%20the%20Rain) &nbsp; Overmono - After the Rain
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Overmono%20After%20the%20Rain) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Overmono%20After%20the%20Rain) &nbsp; Overmono - After the Rain
 
-[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Cunning%20MC%20Slazenger) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Cunning%20MC%20Slazenger) &nbsp; Cunning MC - Slazenger
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Cunning%20MC%20Slazenger) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Cunning%20MC%20Slazenger) &nbsp; Cunning MC - Slazenger
 
-[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Overmono%20Slowmotion) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Overmono%20Slowmotion) &nbsp; Overmono - Slowmotion
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Overmono%20Slowmotion) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Overmono%20Slowmotion) &nbsp; Overmono - Slowmotion
 
-[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/The%20Pogues%20Dirty%20Old%20Town) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=The%20Pogues%20Dirty%20Old%20Town) &nbsp; The Pogues - Dirty Old Town
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/The%20Pogues%20Dirty%20Old%20Town) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=The%20Pogues%20Dirty%20Old%20Town) &nbsp; The Pogues - Dirty Old Town
 
-[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Seb%20Wildblood%204LUV) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Seb%20Wildblood%204LUV) &nbsp; Seb Wildblood - 4LUV
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Seb%20Wildblood%204LUV) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Seb%20Wildblood%204LUV) &nbsp; Seb Wildblood - 4LUV
 
-[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Overmono%20Even%20Angels%20Ghost) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Overmono%20Even%20Angels%20Ghost) &nbsp; Overmono - Even Angels Ghost
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Overmono%20Even%20Angels%20Ghost) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Overmono%20Even%20Angels%20Ghost) &nbsp; Overmono - Even Angels Ghost
 
-[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Tom%20Jarmey%20glass%20like%20water) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Tom%20Jarmey%20glass%20like%20water) &nbsp; Tom Jarmey - glass like water
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Tom%20Jarmey%20glass%20like%20water) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Tom%20Jarmey%20glass%20like%20water) &nbsp; Tom Jarmey - glass like water
 
-[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Sam%20Binga%20Niche%20Flex) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Sam%20Binga%20Niche%20Flex) &nbsp; Sam Binga - Niche Flex
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Sam%20Binga%20Niche%20Flex) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Sam%20Binga%20Niche%20Flex) &nbsp; Sam Binga - Niche Flex
 <!-- tracks_end -->
 
 </td>
@@ -73,25 +73,25 @@
 <td valign="top">
 
 <!-- artists_begin -->
-[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Overmono) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Overmono) &nbsp; Overmono
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Overmono) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Overmono) &nbsp; Overmono
 
-[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/The%20Pogues) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=The%20Pogues) &nbsp; The Pogues
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/The%20Pogues) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=The%20Pogues) &nbsp; The Pogues
 
-[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Sven%20Wunder) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Sven%20Wunder) &nbsp; Sven Wunder
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Sven%20Wunder) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Sven%20Wunder) &nbsp; Sven Wunder
 
-[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/froman) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=froman) &nbsp; froman
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/froman) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=froman) &nbsp; froman
 
-[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Cunning%20MC) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Cunning%20MC) &nbsp; Cunning MC
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Cunning%20MC) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Cunning%20MC) &nbsp; Cunning MC
 
-[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Ora%20Cogan) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Ora%20Cogan) &nbsp; Ora Cogan
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Ora%20Cogan) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Ora%20Cogan) &nbsp; Ora Cogan
 
-[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Nu%20Genea) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Nu%20Genea) &nbsp; Nu Genea
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Nu%20Genea) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Nu%20Genea) &nbsp; Nu Genea
 
-[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Jogging%20House) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Jogging%20House) &nbsp; Jogging House
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Jogging%20House) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Jogging%20House) &nbsp; Jogging House
 
-[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Steve%20Reich) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Steve%20Reich) &nbsp; Steve Reich
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Steve%20Reich) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Steve%20Reich) &nbsp; Steve Reich
 
-[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Blawan) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Blawan) &nbsp; Blawan
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Blawan) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Blawan) &nbsp; Blawan
 <!-- artists_end -->
 
 </td>
