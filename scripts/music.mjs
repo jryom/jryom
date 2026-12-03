@@ -1,6 +1,19 @@
-const api = async (method, period) => {
+const period = "3month";
+const user = process.env.LASTFM_USER;
+
+const searchLinks = (query) =>
+  `[<img alt="spotify" width="18px" align="absmiddle" src="assets/spotify.png" />](https://open.spotify.com/search/${query})` +
+  ` [<img alt="youtube" width="18px" align="absmiddle" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=${query})`;
+
+const api = async (method, params = {}) => {
+  const query = new URLSearchParams({
+    method,
+    api_key: process.env.API_KEY,
+    format: "json",
+    ...params,
+  });
   const response = await fetch(
-    `https://ws.audioscrobbler.com/2.0/?method=${method}&user=${process.env.LASTFM_USER}&api_key=${process.env.API_KEY}&format=json&limit=10&period=${period}`,
+    `https://ws.audioscrobbler.com/2.0/?${query}`,
     { signal: AbortSignal.timeout(30000) }
   );
   if (!response.ok) throw new Error(`Last.fm request failed: ${response.status}`);
@@ -12,26 +25,24 @@ const api = async (method, period) => {
 const tracks = async () => {
   const {
     toptracks: { track },
-  } = await api("user.gettoptracks", "1month");
+  } = await api("user.gettoptracks", { user, limit: 10, period });
   if (!Array.isArray(track) || !track.length) throw new Error("No tracks returned");
 
   const topTracks = track
-    .map((item, idx) => {
+    .map((item) => {
       const searchQuery = encodeURIComponent(
         item.artist.name + " " + item.name
-      );
+      ).replace(/[()]/g, (char) => `%${char.charCodeAt(0).toString(16)}`);
 
       return (
-        `${idx + 1}. ` +
-        `[<img alt="spotify" width="18px" src="assets/spotify.png" />](https://open.spotify.com/search/${searchQuery})` +
-        ` [<img alt="youtube" width="18px" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=${searchQuery}) ` +
-        `[${`${item.artist.name} - ${item.name}`.replace(
+        `${searchLinks(searchQuery)} &nbsp; ` +
+        `${`${item.artist.name} - ${item.name}`.replace(
           /(.{40})..+/,
           "$1…"
-        )}](${item.url})`
+        ).replace(/[\\`*_{}\[\]<>]/g, "\\$&")}`
       );
     })
-    .join("\n");
+    .join("\n\n");
 
   console.log(topTracks);
 };
@@ -39,21 +50,19 @@ const tracks = async () => {
 const artists = async () => {
   const {
     topartists: { artist },
-  } = await api("user.gettopartists", "3month");
+  } = await api("user.gettopartists", { user, limit: 10, period });
   if (!Array.isArray(artist) || !artist.length) throw new Error("No artists returned");
 
   const topArtists = artist
-    .map((item, idx) => {
+    .map((item) => {
       const searchQuery = encodeURIComponent(item.name);
 
       return (
-        `${idx + 1}. ` +
-        `[<img alt="spotify" width="18px" src="assets/spotify.png" />](https://open.spotify.com/search/${searchQuery})` +
-        ` [<img alt="youtube" width="18px" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=${searchQuery}) ` +
-        `[${item.name}](${item.url})`
+        `${searchLinks(searchQuery)} &nbsp; ` +
+        item.name.replace(/[\\`*_{}\[\]<>]/g, "\\$&")
       );
     })
-    .join("\n");
+    .join("\n\n");
 
   console.log(topArtists);
 };
