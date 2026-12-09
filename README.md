@@ -7,7 +7,7 @@
 <h2>Recently starred repos</h2>
 
 <!-- stars_begin -->
-- [riftborders](https://github.com/acsandmann/riftborders)
+- [riftborders](https://github.com/acsandmann/riftborders): <em>a window border system for macOS</em>
 - [tsrs](https://github.com/oxc-project/tsrs): <em>Rust port of the TypeScript 7 type checker</em>
 - [ableton-mcp](https://github.com/ahujasid/ableton-mcp): <em>Control Ableton Live with any LLM: create tracks, arrange clips &amp; compose music via MCP</em>
 - [reddit-mcp-server](https://github.com/ismailsaoulaj/reddit-mcp-server): <em>A production-grade Model Context Protocol (MCP) server. Empowers AI assistants (…</em>
@@ -77,9 +77,9 @@
 
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Gr%C3%B8n) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Gr%C3%B8n) &nbsp; Grøn
 
-&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/The%20Pogues) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=The%20Pogues) &nbsp; The Pogues
-
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Sven%20Wunder) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Sven%20Wunder) &nbsp; Sven Wunder
+
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/The%20Pogues) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=The%20Pogues) &nbsp; The Pogues
 
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Cunning%20MC) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Cunning%20MC) &nbsp; Cunning MC
 
