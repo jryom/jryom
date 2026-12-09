@@ -7,6 +7,7 @@
 <h2>Recently starred repos</h2>
 
 <!-- stars_begin -->
+- [riftborders](https://github.com/acsandmann/riftborders)
 - [tsrs](https://github.com/oxc-project/tsrs): <em>Rust port of the TypeScript 7 type checker</em>
 - [ableton-mcp](https://github.com/ahujasid/ableton-mcp): <em>Control Ableton Live with any LLM: create tracks, arrange clips &amp; compose music via MCP</em>
 - [reddit-mcp-server](https://github.com/ismailsaoulaj/reddit-mcp-server): <em>A production-grade Model Context Protocol (MCP) server. Empowers AI assistants (…</em>
@@ -21,7 +22,6 @@
 - [readest](https://github.com/readest/readest): <em>Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless…</em>
 - [Moonfin-Core](https://github.com/Moonfin-Client/Moonfin-Core): <em>A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, We…</em>
 - [cocoindex-code](https://github.com/cocoindex-io/cocoindex-code): <em>A super light-weight embedded code search engine CLI (AST based) that just works -…</em>
-- [openchamber](https://github.com/openchamber/openchamber): <em>Agentic Development Environment based on OpenCode AI agent</em>
 <!-- stars_end -->
 
 <hr>
