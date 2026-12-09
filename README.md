@@ -65,7 +65,7 @@
 
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Tom%20Jarmey%20glass%20like%20water) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Tom%20Jarmey%20glass%20like%20water) &nbsp; Tom Jarmey - glass like water
 
-&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Sam%20Binga%20Niche%20Flex) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Sam%20Binga%20Niche%20Flex) &nbsp; Sam Binga - Niche Flex
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Gr%C3%B8n%20Enlightenment) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Gr%C3%B8n%20Enlightenment) &nbsp; Grøn - Enlightenment
 <!-- tracks_end -->
 
 </td>
