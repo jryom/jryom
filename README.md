@@ -49,13 +49,13 @@
 <!-- tracks_begin -->
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Overmono%20Knight%20in%20Shining%20Prada) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Overmono%20Knight%20in%20Shining%20Prada) &nbsp; Overmono - Knight in Shining Prada
 
-&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/froman%20If%20You%20Were) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=froman%20If%20You%20Were) &nbsp; froman - If You Were
-
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Overmono%20After%20the%20Rain) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Overmono%20After%20the%20Rain) &nbsp; Overmono - After the Rain
 
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Cunning%20MC%20Slazenger) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Cunning%20MC%20Slazenger) &nbsp; Cunning MC - Slazenger
 
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Overmono%20Slowmotion) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Overmono%20Slowmotion) &nbsp; Overmono - Slowmotion
+
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/froman%20If%20You%20Were) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=froman%20If%20You%20Were) &nbsp; froman - If You Were
 
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Seb%20Wildblood%204LUV) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Seb%20Wildblood%204LUV) &nbsp; Seb Wildblood - 4LUV
 
@@ -83,11 +83,11 @@
 
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Ora%20Cogan) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Ora%20Cogan) &nbsp; Ora Cogan
 
-&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/froman) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=froman) &nbsp; froman
-
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/The%20Pogues) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=The%20Pogues) &nbsp; The Pogues
 
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Nu%20Genea) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Nu%20Genea) &nbsp; Nu Genea
+
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/froman) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=froman) &nbsp; froman
 
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Seb%20Wildblood) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Seb%20Wildblood) &nbsp; Seb Wildblood
 
