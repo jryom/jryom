@@ -63,9 +63,9 @@
 
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/The%20Pogues%20Dirty%20Old%20Town) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=The%20Pogues%20Dirty%20Old%20Town) &nbsp; The Pogues - Dirty Old Town
 
-&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Tom%20Jarmey%20glass%20like%20water) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Tom%20Jarmey%20glass%20like%20water) &nbsp; Tom Jarmey - glass like water
-
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Gr%C3%B8n%20Enlightenment) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Gr%C3%B8n%20Enlightenment) &nbsp; Grøn - Enlightenment
+
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Gr%C3%B8n%20Everything%20Passes) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Gr%C3%B8n%20Everything%20Passes) &nbsp; Grøn - Everything Passes
 <!-- tracks_end -->
 
 </td>
@@ -81,9 +81,9 @@
 
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Cunning%20MC) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Cunning%20MC) &nbsp; Cunning MC
 
-&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/froman) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=froman) &nbsp; froman
-
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Ora%20Cogan) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Ora%20Cogan) &nbsp; Ora Cogan
+
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/froman) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=froman) &nbsp; froman
 
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/The%20Pogues) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=The%20Pogues) &nbsp; The Pogues
 
