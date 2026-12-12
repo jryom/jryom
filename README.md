@@ -7,6 +7,7 @@
 <h2>Recently starred repos</h2>
 
 <!-- stars_begin -->
+- [unkernel](https://github.com/pithings/unkernel): <em>A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.</em>
 - [riftborders](https://github.com/acsandmann/riftborders): <em>a window border system for macOS</em>
 - [tsrs](https://github.com/oxc-project/tsrs): <em>Rust port of the TypeScript 7 type checker</em>
 - [ableton-mcp](https://github.com/ahujasid/ableton-mcp): <em>Control Ableton Live with any LLM: create tracks, arrange clips &amp; compose music via MCP</em>
@@ -21,7 +22,6 @@
 - [saml2aws](https://github.com/Versent/saml2aws): <em>CLI tool which enables you to login and retrieve AWS temporary credentials using a SAML I…</em>
 - [readest](https://github.com/readest/readest): <em>Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless…</em>
 - [Moonfin-Core](https://github.com/Moonfin-Client/Moonfin-Core): <em>A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, We…</em>
-- [cocoindex-code](https://github.com/cocoindex-io/cocoindex-code): <em>A super light-weight embedded code search engine CLI (AST based) that just works -…</em>
 <!-- stars_end -->
 
 <hr>
