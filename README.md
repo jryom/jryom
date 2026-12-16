@@ -91,7 +91,7 @@
 
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Blawan) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Blawan) &nbsp; Blawan
 
-&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Jogging%20House) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Jogging%20House) &nbsp; Jogging House
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Seb%20Wildblood) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Seb%20Wildblood) &nbsp; Seb Wildblood
 <!-- artists_end -->
 
 </td>
