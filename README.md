@@ -65,7 +65,7 @@
 
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Gr%C3%B8n%20Everything%20Passes) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Gr%C3%B8n%20Everything%20Passes) &nbsp; Grøn - Everything Passes
 
-&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Gr%C3%B8n%20Hands%20Through%20Soil) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Gr%C3%B8n%20Hands%20Through%20Soil) &nbsp; Grøn - Hands Through Soil
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Nu%20Genea%20Car%C3%A8) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Nu%20Genea%20Car%C3%A8) &nbsp; Nu Genea - Carè
 <!-- tracks_end -->
 
 </td>
