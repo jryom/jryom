@@ -59,9 +59,9 @@
 
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Seb%20Wildblood%204LUV) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Seb%20Wildblood%204LUV) &nbsp; Seb Wildblood - 4LUV
 
-&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/froman%20If%20You%20Were) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=froman%20If%20You%20Were) &nbsp; froman - If You Were
-
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Gr%C3%B8n%20Enlightenment) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Gr%C3%B8n%20Enlightenment) &nbsp; Grøn - Enlightenment
+
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/froman%20If%20You%20Were) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=froman%20If%20You%20Were) &nbsp; froman - If You Were
 
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Gr%C3%B8n%20Everything%20Passes) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Gr%C3%B8n%20Everything%20Passes) &nbsp; Grøn - Everything Passes
 
