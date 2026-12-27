@@ -55,9 +55,9 @@
 
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Overmono%20Slowmotion) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Overmono%20Slowmotion) &nbsp; Overmono - Slowmotion
 
-&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Overmono%20Even%20Angels%20Ghost) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Overmono%20Even%20Angels%20Ghost) &nbsp; Overmono - Even Angels Ghost
-
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Gr%C3%B8n%20Enlightenment) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Gr%C3%B8n%20Enlightenment) &nbsp; Grøn - Enlightenment
+
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Overmono%20Even%20Angels%20Ghost) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Overmono%20Even%20Angels%20Ghost) &nbsp; Overmono - Even Angels Ghost
 
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Seb%20Wildblood%204LUV) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Seb%20Wildblood%204LUV) &nbsp; Seb Wildblood - 4LUV
 
@@ -65,7 +65,7 @@
 
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Gr%C3%B8n%20Everything%20Passes) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Gr%C3%B8n%20Everything%20Passes) &nbsp; Grøn - Everything Passes
 
-&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Nu%20Genea%20Car%C3%A8) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Nu%20Genea%20Car%C3%A8) &nbsp; Nu Genea - Carè
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Gr%C3%B8n%20Hands%20Through%20Soil) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Gr%C3%B8n%20Hands%20Through%20Soil) &nbsp; Grøn - Hands Through Soil
 <!-- tracks_end -->
 
 </td>
