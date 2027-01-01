@@ -61,11 +61,11 @@
 
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Seb%20Wildblood%204LUV) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Seb%20Wildblood%204LUV) &nbsp; Seb Wildblood - 4LUV
 
-&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Gr%C3%B8n%20Everything%20Passes) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Gr%C3%B8n%20Everything%20Passes) &nbsp; Grøn - Everything Passes
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Nu%20Genea%20Car%C3%A8) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Nu%20Genea%20Car%C3%A8) &nbsp; Nu Genea - Carè
 
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/froman%20If%20You%20Were) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=froman%20If%20You%20Were) &nbsp; froman - If You Were
 
-&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Gr%C3%B8n%20Hands%20Through%20Soil) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Gr%C3%B8n%20Hands%20Through%20Soil) &nbsp; Grøn - Hands Through Soil
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Gr%C3%B8n%20Everything%20Passes) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Gr%C3%B8n%20Everything%20Passes) &nbsp; Grøn - Everything Passes
 <!-- tracks_end -->
 
 </td>
@@ -79,11 +79,11 @@
 
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Sven%20Wunder) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Sven%20Wunder) &nbsp; Sven Wunder
 
+&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Nu%20Genea) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Nu%20Genea) &nbsp; Nu Genea
+
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Cunning%20MC) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Cunning%20MC) &nbsp; Cunning MC
 
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Ora%20Cogan) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Ora%20Cogan) &nbsp; Ora Cogan
-
-&nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Nu%20Genea) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Nu%20Genea) &nbsp; Nu Genea
 
 &nbsp;&nbsp;[<img alt="spotify" width="18px" align="texttop" src="assets/spotify.png" />](https://open.spotify.com/search/Steve%20Reich) [<img alt="youtube" width="18px" align="texttop" src="assets/youtube.png" />](https://www.youtube.com/results?search_query=Steve%20Reich) &nbsp; Steve Reich
 
